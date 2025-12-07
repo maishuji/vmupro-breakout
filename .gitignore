@@ -1,0 +1,18 @@
+# VMU Pro build artifacts
+*.vmupack
+debug/
+
+# Python virtual environment
+vmu-dev/
+.venv/
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/settings.json
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
